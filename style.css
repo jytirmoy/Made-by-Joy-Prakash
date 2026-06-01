@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #03070a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.garden-container {
+    position: relative;
+    width: 420px;
+    height: 750px;
+    background: linear-gradient(to bottom, #040914 0%, #071624 40%, #0a2419 80%, #030f0a 100%);
+    border-radius: 25px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Good Evening টেক্সট স্টাইল ও অ্যানিমেশন */
+.greeting-text {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color:#228B22;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #ffaa00, 0 0 20px #ff5500;
+    z-index: 10;
+    animation: slideUpText 4s cubic-bezier(0.25, 1, 0.5, 1) forwards, pulseText 2s infinite alternate ease-in-out 4s;
+}
+
+@keyframes slideUpText {
+    0% {
+        bottom: -60px;
+        opacity: 0;
+        transform: scale(0.7);
+    }
+    100% {
+        bottom: 520px; /* স্ক্রিনের ওপরের অংশে এসে স্থির হবে */
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes pulseText {
+    0% {
+        text-shadow: 0 0 10px #ffaa00, 0 0 20px #ff5500;
+        transform: scale(1);
+    }
+    100% {
+        text-shadow: 0 0 20px #ffaa00, 0 0 40px #ffaa00, 0 0 60px #ff5500;
+        transform: scale(1.05);
+        color: #ffffff;
+    }
+}
+
+/* মেঘলা ও তারার আকাশ */
+.stars {
+    position: absolute;
+    width: 100%;
+    height: 50%;
+    background: radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+                radial-gradient(1.5px 1.5px at 100px 150px, #fff, transparent),
+                radial-gradient(1px 1px at 250px 80px, #fff, transparent),
+                radial-gradient(2px 2px at 350px 200px, #fff, transparent);
+    background-size: 200px 200px;
+    opacity: 0.6;
+    animation: pulseGlow 4s infinite alternate;
+}
+
+.nebula {
+    position: absolute;
+    top: 50px;
+    left: 10%;
+    width: 80%;
+    height: 250px;
+    background: radial-gradient(circle, rgba(26, 68, 102, 0.4) 0%, transparent 70%);
+    filter: blur(30px);
+}
+
+/* উদ্ভিদ প্যানেল */
+.magical-plants {
+    position: absolute;
+    bottom: 40px;
+    width: 100%;
+    height: 500px;
+    z-index: 2;
+}
+
+.flower {
+    position: absolute;
+    width: 220px;
+    height: 400px;
+    bottom: 0;
+    transform-origin: bottom center;
+}
+
+.f1 { left: -10px; animation: swayLeft 5s infinite ease-in-out alternate; }
+.f2 { left: 100px; animation: swayCenter 4s infinite ease-in-out alternate; }
+.f3 { right: -10px; animation: swayRight 5.5s infinite ease-in-out alternate; }
+
+@keyframes swayLeft {
+    0% { transform: rotate(-1deg) skewX(-1deg); }
+    100% { transform: rotate(3deg) skewX(2deg); }
+}
+@keyframes swayCenter {
+    0% { transform: rotate(-2deg); }
+    100% { transform: rotate(2deg); }
+}
+@keyframes swayRight {
+    0% { transform: rotate(-3deg) skewX(-2deg); }
+    100% { transform: rotate(1deg) skewX(1deg); }
+}
+
+.pulse-glow {
+    animation: flowerGlow 2s infinite alternate ease-in-out;
+    transform-origin: center;
+}
+
+@keyframes flowerGlow {
+    0% { transform: scale(0.85); opacity: 0.6; }
+    100% { transform: scale(1.15); opacity: 1; }
+}
+
+/* ঘন ম্যাজিক ঘাস */
+.grass-blend {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 140px;
+    background: linear-gradient(to top, #020805 20%, #061f11 50%, rgba(13, 56, 30, 0.8) 80%, transparent 100%);
+    z-index: 3;
+    border-top-left-radius: 40% 30px;
+    border-top-right-radius: 40% 30px;
+    box-shadow: inset 0 20px 30px rgba(26, 224, 109, 0.1);
+}
+
+/* নিয়ন রিং সহ ভাসমান হার্ট */
+.floating-hearts {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.heart-ring {
+    position: absolute;
+    bottom: -60px;
+    border: 2px solid rgba(0, 255, 200, 0.4);
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: floatUp 7s infinite linear;
+}
+
+.heart {
+    font-size: 16px;
+    filter: drop-shadow(0 0 8px #ff2a2a);
+}
+
+.hr1 { left: 10%; width: 45px; height: 45px; animation-duration: 6s; animation-delay: 0s; }
+.hr2 { left: 30%; width: 35px; height: 35px; animation-duration: 8s; animation-delay: 2s; }
+.hr3 { left: 75%; width: 50px; height: 50px; animation-duration: 7s; animation-delay: 1s; }
+.hr4 { left: 85%; width: 40px; height: 40px; animation-duration: 9s; animation-delay: 3.5s; }
+
+@keyframes floatUp {
+    0% { transform: translateY(0) scale(0.6); opacity: 0; }
+    15% { opacity: 1; }
+    85% { opacity: 0.7; }
+    100% { transform: translateY(-780px) scale(1.1); opacity: 0; }
+}
+
+@keyframes pulseGlow {
+    0% { opacity: 0.4; }
+    100% { opacity: 0.8; }
+}

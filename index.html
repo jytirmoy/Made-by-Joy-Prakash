@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Glowing Garden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="garden-container">
+        <div class="stars"></div>
+        <div class="nebula"></div>
+
+        <div class="greeting-text">Good Evening</div>
+
+        <div class="floating-hearts">
+            <div class="heart-ring hr1"><div class="heart">❤️</div></div>
+            <div class="heart-ring hr2"><div class="heart">❤️</div></div>
+            <div class="heart-ring hr3"><div class="heart">❤️</div></div>
+            <div class="heart-ring hr4"><div class="heart">❤️</div></div>
+        </div>
+
+        <div class="magical-plants">
+            
+            <svg class="flower f1" viewBox="0 0 200 400">
+                <path d="M100,400 Q80,250 60,150" fill="none" stroke="url(#stem-grad)" stroke-width="8" stroke-linecap="round"/>
+                <path d="M85,300 Q40,280 30,250 Q50,240 80,275" fill="url(#leaf-grad)" />
+                <path d="M75,220 Q30,190 25,160 Q45,160 70,190" fill="url(#leaf-grad)" />
+                <g transform="translate(60,140)">
+                    <circle cx="0" cy="0" r="30" fill="url(#glow-grad)" class="pulse-glow"/>
+                    <path d="M0,0 C-20,-40 20,-40 0,0 C40,-20 40,20 0,0 C20,40 -20,40 0,0 C-40,20 -40,-20 0,0" fill="url(#flower-grad)"/>
+                    <ellipse cx="0" cy="0" rx="12" ry="8" fill="#fffb96"/>
+                </g>
+            </svg>
+
+            <svg class="flower f2" viewBox="0 0 200 400">
+                <path d="M100,400 Q100,200 100,100" fill="none" stroke="url(#stem-grad)" stroke-width="10" stroke-linecap="round"/>
+                <path d="M100,320 Q140,290 160,310 Q130,340 100,320" fill="url(#leaf-grad)" />
+                <path d="M100,260 Q50,230 30,250 Q60,280 100,260" fill="url(#leaf-grad)" />
+                <path d="M100,180 Q150,150 170,180 Q130,210 100,180" fill="url(#leaf-grad)" />
+                <g transform="translate(100,90)">
+                    <circle cx="0" cy="0" r="45" fill="url(#glow-grad)" class="pulse-glow"/>
+                    <g class="petals">
+                        <path d="M0,0 C-25,-50 25,-50 0,0" fill="url(#flower-grad)" transform="rotate(0)"/>
+                        <path d="M0,0 C-25,-50 25,-50 0,0" fill="url(#flower-grad)" transform="rotate(72)"/>
+                        <path d="M0,0 C-25,-50 25,-50 0,0" fill="url(#flower-grad)" transform="rotate(144)"/>
+                        <path d="M0,0 C-25,-50 25,-50 0,0" fill="url(#flower-grad)" transform="rotate(216)"/>
+                        <path d="M0,0 C-25,-50 25,-50 0,0" fill="url(#flower-grad)" transform="rotate(288)"/>
+                    </g>
+                    <circle cx="0" cy="0" r="14" fill="#fffb96"/>
+                </g>
+            </svg>
+
+            <svg class="flower f3" viewBox="0 0 200 400">
+                <path d="M100,400 Q120,240 140,130" fill="none" stroke="url(#stem-grad)" stroke-width="8" stroke-linecap="round"/>
+                <path d="M110,280 Q150,250 170,220 Q145,220 115,250" fill="url(#leaf-grad)" />
+                <path d="M125,190 Q165,170 180,140 Q155,140 130,165" fill="url(#leaf-grad)" />
+                <g transform="translate(140,120)">
+                    <circle cx="0" cy="0" r="35" fill="url(#glow-grad)" class="pulse-glow"/>
+                    <path d="M0,0 C-20,-40 20,-40 0,0 C40,-20 40,20 0,0 C20,40 -20,40 0,0 C-40,20 -40,-20 0,0" fill="url(#flower-grad)"/>
+                    <ellipse cx="0" cy="0" rx="12" ry="8" fill="#fffb96"/>
+                </g>
+            </svg>
+
+        </div>
+
+        <div class="grass-blend"></div>
+
+        <svg width="0" height="0">
+            <defs>
+                <linearGradient id="stem-grad" x1="0%" y1="100%" x2="0%" y2="0%">
+                    <stop offset="0%" stop-color="#052211"/>
+                    <stop offset="100%" stop-color="#1ae06d"/>
+                </linearGradient>
+                <linearGradient id="leaf-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#0a5228"/>
+                    <stop offset="100%" stop-color="#05200e"/>
+                </linearGradient>
+                <linearGradient id="flower-grad" x1="0%" y1="100%" x2="0%" y2="0%">
+                    <stop offset="0%" stop-color="#ffaa00"/>
+                    <stop offset="50%" stop-color="#ffee55"/>
+                    <stop offset="100%" stop-color="#ffffff"/>
+                </linearGradient>
+                <radialGradient id="glow-grad">
+                    <stop offset="0%" stop-color="rgba(255,230,100,0.8)"/>
+                    <stop offset="50%" stop-color="rgba(255,150,0,0.3)"/>
+                    <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+                </radialGradient>
+            </defs>
+        </svg>
+    </div>
+
+</body>
+</html>
